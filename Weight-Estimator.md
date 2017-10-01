@@ -8,14 +8,6 @@ This component follows a hierarchical design where WeightEstimator is a contract
 obeys the contract and computes the weight appropriately.
  
 ## Code Components ##
-* [WeightEstimator.java](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/66623223f61da8be0310d76a8359ab29e681c971/src/main/java/com/aml/spamfilter/weightedbagging/WeightEstimator.java?at=master&fileviewer=file-view-default)
-
-* [KernelWeightEstimator.java](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/66623223f61da8be0310d76a8359ab29e681c971/src/main/java/com/aml/spamfilter/weightedbagging/KernelWeightEstimator.java?at=master)
-
-* [HistogramWeightEstimator.java](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/66623223f61da8be0310d76a8359ab29e681c971/src/main/java/com/aml/spamfilter/weightedbagging/HistogramWeightEstimator.java?at=master)
-
-* [KNearestNeighborWeightEstimator.java](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/66623223f61da8be0310d76a8359ab29e681c971/src/main/java/com/aml/spamfilter/weightedbagging/KNearestNeighborWeightEstimator.java?at=master)
-
+* [Weighted Bagging](https://github.com/sarankrish0413/adversarial_machine_learning/tree/master/src/main/java/com/aml/spamfilter/weightedbagging)
 
 ## Design ##
-![Design of Weight Estimator](https://bitbucket.org/sarankuw/adversarial_machine_learning/downloads/weightestimator.png "Weight Estimator Design")
