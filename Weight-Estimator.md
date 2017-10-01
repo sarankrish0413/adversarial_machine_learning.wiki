@@ -11,3 +11,4 @@ obeys the contract and computes the weight appropriately.
 * [Weighted Bagging](https://github.com/sarankrish0413/adversarial_machine_learning/tree/master/src/main/java/com/aml/spamfilter/weightedbagging)
 
 ## Design ##
+![](https://raw.githubusercontent.com/wiki/sarankrish0413/adversarial_machine_learning/images/weightestimator.png)
