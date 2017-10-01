@@ -2,21 +2,20 @@
 This component takes in the Feature Set as input and runs the experiment for three weight estimation techniques and plots the graph.
  
 ## Code Components ##
-* [ExperimentRunner.java](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/66623223f61da8be0310d76a8359ab29e681c971/src/main/java/com/aml/spamfilter/experiment/ExperimentRunner.java?at=master&fileviewer=file-view-default)
+* [ExperimentRunner.java](https://github.com/sarankrish0413/adversarial_machine_learning/blob/master/src/main/java/com/aml/spamfilter/experiment/ExperimentRunner.java)
 
-* [DatasetCreator.java](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/53318b065575fe183a98622eafd2b3827b2f165f/src/main/java/com/aml/spamfilter/common/DatasetCreator.java?at=master&fileviewer=file-view-default)
+* [DatasetCreator.java](https://github.com/sarankrish0413/adversarial_machine_learning/blob/master/src/main/java/com/aml/spamfilter/common/DatasetCreator.java)
 
 ## Test Components ##
-* [ExperimentRunnerTest.java](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/66623223f61da8be0310d76a8359ab29e681c971/src/test/java/com/aml/spamfilter/experiment/ExperimentRunnerTest.java?at=master&fileviewer=file-view-default)
+* [ExperimentRunnerTest.java](https://github.com/sarankrish0413/adversarial_machine_learning/blob/master/src/test/java/com/aml/spamfilter/experiment/ExperimentRunnerTest.java)
 
-* [DatasetCreatorTest.java](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/53318b065575fe183a98622eafd2b3827b2f165f/src/test/java/com/aml/spamfilter/common/DatasetCreatorTest.java?at=master&fileviewer=file-view-default)
+* [DatasetCreatorTest.java](https://github.com/sarankrish0413/adversarial_machine_learning/blob/master/src/test/java/com/aml/spamfilter/common/DatasetCreatorTest.java)
 
 
 
 ## Design ##
 
-```
-#!java
+```java
 
 public Map<String, List<Double>> runExperiment() throws Exception {
         // Measure of AUC for all probability density methods in experiment
@@ -69,10 +68,8 @@ public Map<String, List<Double>> runExperiment() throws Exception {
 ```
 
 ## Test Strategy ##
-* See the [resources](https://bitbucket.org/sarankuw/adversarial_machine_learning/src/53318b065575fe183a98622eafd2b3827b2f165f/src/test/resources/featureselection/?at=master) to see the test data
 
-```
-#!java
+```java
 
 public void testRunExperiment() throws Exception {
     // Arrange
