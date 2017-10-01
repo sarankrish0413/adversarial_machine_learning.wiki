@@ -16,9 +16,9 @@ I have took the [TREC 2007](http://plg.uwaterloo.ca/~gvcormac/treccorpus07/) dat
 ## Technical Components
 There are three components whose functionality goes by its name. Please read the detailed design of each component by following the link.
 
-* [Feature Set Creation](https://github.com/sarankrish0413/adversarial_machine_learning/wiki/FeatureSetCreation)
-* [Experiment Runner](https://github.com/sarankrish0413/adversarial_machine_learning/wiki/ExperimentRunner)
-* [Weight Estimator](https://github.com/sarankrish0413/adversarial_machine_learning/wiki/WeightEstimator)
+* [Feature Set Creation](https://github.com/sarankrish0413/adversarial_machine_learning/wiki/Feature-Set-Creation)
+* [Experiment Runner](https://github.com/sarankrish0413/adversarial_machine_learning/wiki/Experiment-Runner)
+* [Weight Estimator](https://github.com/sarankrish0413/adversarial_machine_learning/wiki/Weight-Estimator)
 
 ## References
 [1] Battista Biggio, Igino Corona, Giorgio Fumera, Giorgio Giacinto, and Fabio Roli. Bagging classifiers for fighting poisoning attacks in adversarial classification tasks. In International Workshop on Multiple Classifier Systems, pages 350–359. Springer, 2011.
